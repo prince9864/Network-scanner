@@ -5,7 +5,7 @@ SERVICES = {
     21: "FTP", 22: "SSH", 23: "Telnet", 25: "SMTP", 53: "DNS", 80: "HTTP",
     110: "POP3", 139: "NetBIOS", 143: "IMAP", 443: "HTTPS", 445: "SMB",
     3306: "MySQL", 3389: "RDP", 5432: "PostgreSQL", 5900: "VNC",
-    8000: "HTTP", 8080: "HTTP",
+    8000: "HTTP", 8080: "HTTP",135: "MSRPC",
 }
 HTTP_PORTS = {80, 8000, 8080, 8180}
 
