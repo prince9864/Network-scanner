@@ -25,3 +25,16 @@ Public targets other than scanme.nmap.org need `--authorized`.
 - TCP connect scan over IPv4 only
 - HTTPS banners are not read (needs a TLS handshake)
 - Risk flags are simple pattern matches, not a vulnerability assessment
+## Features
+- Multithreaded TCP port scanning
+- Banner grabbing and service detection
+- Flags for risky or outdated services
+- HTML and JSON report export
+
+## Installation
+```
+git clone https://github.com/prince9864/Network-scanner.git
+cd Network-scanner
+```
+
+## Screenshot
